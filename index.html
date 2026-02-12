@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Anime style font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<title>Anime Task Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="top-bar">
+<h1>⚔ Anime Task Manager</h1>
+<button onclick="toggleDarkMode()" class="anime-btn">🌙</button>
+</div>
+
+<div class="input-area">
+<input type="text" id="taskInput" placeholder="Enter your mission...">
+<input type="datetime-local" id="taskTime">
+<button onclick="addTask()" class="anime-btn">ADD</button>
+</div>
+
+<div class="progress-container">
+<div id="progressBar"></div>
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<audio id="reminderSound">
+<source src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
